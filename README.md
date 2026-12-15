@@ -15,8 +15,8 @@ I spent two years at Tayana Mobility Technologies building telecom microservices
 ## Selected work
 
 - **[Strava-Local-LLM-Dashboard](https://github.com/AkshayCK06/Strava-Local-LLM-Dashboard)**: Jupyter dashboard for Strava data with OAuth 2.0 API sync, Pandas processing, Plotly/Folium charts and route maps, and Q&A answered by a local LLM (Ollama + mistral-nemo). Team project, Hochschule Emden/Leer.
-- **Embedded barcode detection (Pico4ML / RP2040)**: CNN exported to INT8 TensorFlow Lite Micro. Repository coming soon.
-- **[WebPortfolio](https://github.com/AkshayCK06/WebPortfolio)**: my portfolio site. [View it live](https://akshayck06.github.io/WebPortfolio)
+- **[Embedded barcode detection](https://github.com/AkshayCK06/Barcode-Reader-with-a-Pico4ML)**: Built an Embedded Barcode Reader with Pico4ML Board.
+- **[WebPortfolio](https://github.com/AkshayCK06/WebPortfolio)**: my portfolio site. [View it live](https://akshayck06.github.io/)
 
 ## Let's connect
 
