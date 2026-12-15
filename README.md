@@ -20,4 +20,4 @@ I spent two years at Tayana Mobility Technologies building telecom microservices
 
 ## Let's connect
 
-[Portfolio](https://akshayck06.github.io/WebPortfolio) · [LinkedIn](https://www.linkedin.com/in/akshay-c-kashyap/) · akshayckashyap@gmail.com
+[Portfolio](https://akshayck06.github.io/) · [LinkedIn](https://www.linkedin.com/in/akshay-c-kashyap/) · akshayckashyap@gmail.com
