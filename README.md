@@ -6,7 +6,7 @@ I spent two years at Tayana Mobility Technologies building telecom microservices
 
 - 📍 Emden, Germany · open to relocating
 - 🔎 Looking for Werkstudent, internship, and graduate roles in software, data, and ML/AI
-- 🗣️ English C1 · German A2 (learning)
+- 🗣️ English C1 · German B1
 
 ## Core toolkit
 
